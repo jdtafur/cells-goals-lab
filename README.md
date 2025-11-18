@@ -2,6 +2,53 @@
 
 This project aims to be an example application showing the Platform capabilities, as well as a starting project/boilerplate for your project, and a quick guide about how to build applications with Cells Platform.
 
+## Prerequisites
+
+Before you begin, ensure you have the following installed on your system:
+
+- **Node.js** (v20.19.5 recommended) - Managed through NVM
+- **NVM (Node Version Manager)** - For managing Node.js versions
+
+### Quick Setup
+
+We provide an automated setup script that will install NVM, Node.js, and project dependencies:
+
+```sh
+./setup.sh
+```
+
+This script will:
+1. Install NVM if not already present
+2. Install the correct Node.js version (as specified in `.nvmrc`)
+3. Install all project dependencies
+
+**Note:** If you're installing NVM for the first time, you may need to restart your terminal after running the setup script, then run `nvm use` to activate the correct Node version.
+
+### Manual Setup
+
+If you prefer to set up manually:
+
+1. **Install NVM:**
+   ```sh
+   curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
+   ```
+   
+   After installation, restart your terminal or run:
+   ```sh
+   source ~/.bashrc  # or source ~/.zshrc if using zsh
+   ```
+
+2. **Install Node.js:**
+   ```sh
+   nvm install
+   nvm use
+   ```
+
+3. **Install project dependencies:**
+   ```sh
+   npm install
+   ```
+
 ## What has it got?
 
 - It showcases the minimal sample application built with [LitElement](https://lit.dev/) and declarative pages, using our latest stack (Cells Cli 4.6 & Cells Bridge).
